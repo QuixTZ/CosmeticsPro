@@ -1,0 +1,34 @@
+# ==========================================
+#   CosmeticsPro — Конфигурация кейсов
+# ==========================================
+# Вы можете настраивать кейсы как здесь, так и полностью через меню в игре: /coscases admin (или /ca cases)
+
+cases:
+  classic:
+    display: "&#FFD980&l✦ Классический кейс"
+    icon: CHEST
+    price: 1000
+    animation: WHEEL_CIRCLE
+    idle-effect: FLOATING_CROWN
+    animation-seconds: 4.0
+    particle-color: "#FFD980"
+    duplicate-refund-percent: 40
+    rewards:
+      butterfly_wings: 30.0
+      angel_wings: 15.0
+      phoenix_wings: 6.0
+    locations: []
+
+  halloween:
+    display: "&#FB923C&l🎃 Хэллоуинский кейс"
+    icon: CARVED_PUMPKIN
+    price: 1500
+    animation: MYSTERY_BOXES
+    idle-effect: HALLOWEEN_PUMPKINS
+    animation-seconds: 4.5
+    particle-color: "#FB923C"
+    duplicate-refund-percent: 40
+    rewards:
+      demon_wings: 12.0
+      dragon_wings: 5.0
+    locations: []

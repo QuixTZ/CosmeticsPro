@@ -1,0 +1,2236 @@
+# =========================================================================
+#        Каталог косметики CosmeticsPro (140 уникальных предметов, 16 редкостей)
+# =========================================================================
+# Все предметы уникальны: без дубликатов, без флагов и однотипных иконок.
+# Питомцы используют яйца призыва, ауры/следы/убийства — цветные зелья,
+# а титулы автоматически отображаются суффиксом рядом с ником в Tab!
+
+cosmetics:
+
+  angel_wings:
+    category: WINGS
+    display: "&#FFFFFFКрылья Серафима"
+    icon: FEATHER
+    permission: "cosmetics.wings.angel_wings"
+    rarity: EPIC
+    obtain-type: SHOP
+    price: 2500
+    obtain-note: "Белоснежные ангельские крылья с золотым сиянием"
+    shape: ANGEL_WINGS
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFF3B0"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  phoenix_wings:
+    category: WINGS
+    display: "&#FF8A4CКрылья Феникса"
+    icon: BLAZE_POWDER
+    permission: "cosmetics.wings.phoenix_wings"
+    rarity: LEGENDARY
+    obtain-type: SHOP
+    price: 4500
+    obtain-note: "Огненные перья возрождения с искрами пламени"
+    shape: PHOENIX_WINGS
+    primary-color: "#FF5E1A"
+    secondary-color: "#FFD54F"
+    accent-particle: FLAME
+    scale: 1.08
+
+  demon_wings:
+    category: WINGS
+    display: "&#FF3355Крылья Архидемона"
+    icon: NETHERITE_SCRAP
+    permission: "cosmetics.wings.demon_wings"
+    rarity: HALLOWEEN
+    obtain-type: SHOP
+    price: 4200
+    obtain-note: "Перепончатые тёмно-багровые крылья Бездны"
+    shape: DEMON_WINGS
+    primary-color: "#C81D3B"
+    secondary-color: "#1F1424"
+    accent-particle: SMOKE_NORMAL
+    scale: 1.05
+
+  butterfly_wings:
+    category: WINGS
+    display: "&#F4A7B9Крылья Сакуровой Бабочки"
+    icon: PINK_PETALS
+    permission: "cosmetics.wings.butterfly_wings"
+    rarity: SAKURA
+    obtain-type: SHOP
+    price: 1800
+    obtain-note: "Нежные розово-лавандовые узорчатые крылья"
+    shape: BUTTERFLY_WINGS
+    primary-color: "#F4A7B9"
+    secondary-color: "#C4B5FD"
+    accent-particle: CHERRY_LEAVES
+    scale: 1.0
+
+  dragon_wings:
+    category: WINGS
+    display: "&#A855F7Крылья Дракона Края"
+    icon: DRAGON_BREATH
+    permission: "cosmetics.wings.dragon_wings"
+    rarity: MYTHIC
+    obtain-type: QUEST
+    price: 0
+    obtain-note: "Выдаются за особые боевые достижения"
+    shape: DRAGON_WINGS
+    primary-color: "#9333EA"
+    secondary-color: "#2E1065"
+    accent-particle: DRAGON_BREATH
+    scale: 1.15
+
+  cyber_valkyrie_wings:
+    category: WINGS
+    display: "&#5CE1E6Крылья Валькирии"
+    icon: PRISMARINE_SHARD
+    permission: "cosmetics.wings.cyber_valkyrie_wings"
+    rarity: RARE
+    obtain-type: SHOP
+    price: 2100
+    obtain-note: "Энергетические клинки света за спиной"
+    shape: VALKYRIE_WINGS
+    primary-color: "#38BDF8"
+    secondary-color: "#E0F2FE"
+    accent-particle: ELECTRIC_SPARK
+    scale: 1.05
+
+  common_moth_wings:
+    category: WINGS
+    display: "&#B8C4D0Крылья Ночного Мотылька"
+    icon: STRING
+    permission: "cosmetics.wings.common_moth_wings"
+    rarity: COMMON
+    obtain-type: SHOP
+    price: 900
+    obtain-note: "Лёгкие серебристые крылья стрекозы"
+    shape: FAIRY_WINGS
+    primary-color: "#CBD5E1"
+    secondary-color: "#F8FAFC"
+    accent-particle: NONE
+    scale: 1.0
+
+  winter_crystal_wings:
+    category: WINGS
+    display: "&#7DD3FCКрылья Ледяного Кристалла"
+    icon: BLUE_ICE
+    permission: "cosmetics.wings.winter_crystal_wings"
+    rarity: WINTER
+    obtain-type: SHOP
+    price: 3500
+    obtain-note: "Веер острых морозных кристаллов"
+    shape: CRYSTAL_WINGS
+    primary-color: "#7DD3FC"
+    secondary-color: "#FFFFFF"
+    accent-particle: SNOWFLAKE
+    scale: 1.05
+
+  cyber_mecha_wings:
+    category: WINGS
+    display: "&#22D3EEМеха-Крылья Кибер-Ястреба"
+    icon: PRISMARINE_CRYSTALS
+    permission: "cosmetics.wings.cyber_mecha_wings"
+    rarity: CYBER
+    obtain-type: SHOP
+    price: 4600
+    obtain-note: "Голографические техно-панели с двигателями"
+    shape: CYBER_MECHA_WINGS
+    primary-color: "#22D3EE"
+    secondary-color: "#A855F7"
+    accent-particle: ELECTRIC_SPARK
+    scale: 1.05
+
+  halloween_bone_wings:
+    category: WINGS
+    display: "&#FB923CКости Тыквенного Лорда"
+    icon: CARVED_PUMPKIN
+    permission: "cosmetics.wings.halloween_bone_wings"
+    rarity: HALLOWEEN
+    obtain-type: SHOP
+    price: 3700
+    obtain-note: "Костяные ребристые крылья с пламенем душ"
+    shape: BONE_SKELETON_WINGS
+    primary-color: "#FB923C"
+    secondary-color: "#7C3AED"
+    accent-particle: SOUL_FIRE_FLAME
+    scale: 1.05
+
+  volcanic_seraph_wings:
+    category: WINGS
+    display: "&#FF4500Крылья Вулканического Серафима"
+    icon: MAGMA_CREAM
+    permission: "cosmetics.wings.volcanic_seraph_wings"
+    rarity: VOLCANIC
+    obtain-type: SHOP
+    price: 4900
+    obtain-note: "Шестикрылые лавовые крылья извержения"
+    shape: SOLAR_SERAPH_WINGS
+    primary-color: "#FF4500"
+    secondary-color: "#FFD700"
+    accent-particle: FLAME
+    scale: 1.1
+
+  volcanic_tentacle_wings:
+    category: WINGS
+    display: "&#EA580CЩупальца Лавового Титана"
+    icon: BLAZE_ROD
+    permission: "cosmetics.wings.volcanic_tentacle_wings"
+    rarity: VOLCANIC
+    obtain-type: SHOP
+    price: 4400
+    obtain-note: "Шесть извивающихся магмовых щупалец"
+    shape: TENTACLE_WINGS
+    primary-color: "#EA580C"
+    secondary-color: "#1C1917"
+    accent-particle: LAVA
+    scale: 1.05
+
+  cosmic_fairy_wings:
+    category: WINGS
+    display: "&#818CF8Крылья Звёздной Феи"
+    icon: ENDER_EYE
+    permission: "cosmetics.wings.cosmic_fairy_wings"
+    rarity: COSMIC
+    obtain-type: SHOP
+    price: 3800
+    obtain-note: "Четырёхлепестковые крылья туманности"
+    shape: FAIRY_WINGS
+    primary-color: "#818CF8"
+    secondary-color: "#F472B6"
+    accent-particle: END_ROD
+    scale: 1.05
+
+  abyssal_kraken_wings:
+    category: WINGS
+    display: "&#0EA5E9Щупальца Кракена Бездны"
+    icon: NAUTILUS_SHELL
+    permission: "cosmetics.wings.abyssal_kraken_wings"
+    rarity: ABYSSAL
+    obtain-type: SHOP
+    price: 4300
+    obtain-note: "Тёмно-морские щупальца глубин"
+    shape: TENTACLE_WINGS
+    primary-color: "#0284C7"
+    secondary-color: "#0F172A"
+    accent-particle: WATER_SPLASH
+    scale: 1.05
+
+  toxic_mecha_wings:
+    category: WINGS
+    display: "&#84CC16Био-Меха Крылья Реактора"
+    icon: SLIME_BALL
+    permission: "cosmetics.wings.toxic_mecha_wings"
+    rarity: TOXIC
+    obtain-type: SHOP
+    price: 4000
+    obtain-note: "Кислотные техно-крылья биолаборатории"
+    shape: CYBER_MECHA_WINGS
+    primary-color: "#84CC16"
+    secondary-color: "#FACC15"
+    accent-particle: SLIME
+    scale: 1.05
+
+  celestial_archangel_wings:
+    category: WINGS
+    display: "&#FEF08AКрылья Высшего Архангела"
+    icon: NETHER_STAR
+    permission: "cosmetics.wings.celestial_archangel_wings"
+    rarity: CELESTIAL
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Божественные шестикрылые крылья света"
+    shape: SOLAR_SERAPH_WINGS
+    primary-color: "#FEF08A"
+    secondary-color: "#FFFFFF"
+    accent-particle: END_ROD
+    scale: 1.12
+
+  secret_prism_wings:
+    category: WINGS
+    display: "&#F43F5EСекретные Призматические Крылья"
+    icon: ECHO_SHARD
+    permission: "cosmetics.wings.secret_prism_wings"
+    rarity: SECRET
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Редчайшие призматические кристаллы"
+    shape: CRYSTAL_WINGS
+    primary-color: "#F43F5E"
+    secondary-color: "#22D3EE"
+    accent-particle: END_ROD
+    scale: 1.1
+
+  forbidden_reaper_wings:
+    category: WINGS
+    display: "&#DC2626Запретные Крылья Жнеца"
+    icon: WITHER_ROSE
+    permission: "cosmetics.wings.forbidden_reaper_wings"
+    rarity: FORBIDDEN
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Проклятые костяные крылья из Бездны"
+    shape: BONE_SKELETON_WINGS
+    primary-color: "#F8FAFC"
+    secondary-color: "#DC2626"
+    accent-particle: SOUL_FIRE_FLAME
+    scale: 1.12
+
+  common_silk_cloak:
+    category: CLOAKS
+    display: "&#B8C4D0Шёлковый Плащ Странника"
+    icon: PHANTOM_MEMBRANE
+    permission: "cosmetics.cloaks.common_silk_cloak"
+    rarity: COMMON
+    obtain-type: SHOP
+    price: 850
+    obtain-note: "Лёгкий серебристый плащ"
+    shape: ROYAL_CLOAK
+    primary-color: "#CBD5E1"
+    secondary-color: "#94A3B8"
+    accent-particle: NONE
+    scale: 1.0
+
+  royal_cloak:
+    category: CLOAKS
+    display: "&#FF4D6DКоролевская Мантия"
+    icon: GLISTERING_MELON_SLICE
+    permission: "cosmetics.cloaks.royal_cloak"
+    rarity: RARE
+    obtain-type: SHOP
+    price: 1900
+    obtain-note: "Алая королевская мантия с золотой каймой"
+    shape: ROYAL_CLOAK
+    primary-color: "#FF4D6D"
+    secondary-color: "#FFD700"
+    accent-particle: NONE
+    scale: 1.0
+
+  sakura_cloak:
+    category: CLOAKS
+    display: "&#F9A8D4Плащ Цветущей Сакуры"
+    icon: CHERRY_SAPLING
+    permission: "cosmetics.cloaks.sakura_cloak"
+    rarity: SAKURA
+    obtain-type: SHOP
+    price: 2700
+    obtain-note: "Нежный плащ из лепестков сакуры"
+    shape: SAKURA_CLOAK
+    primary-color: "#F9A8D4"
+    secondary-color: "#FFFFFF"
+    accent-particle: CHERRY_LEAVES
+    scale: 1.0
+
+  frost_cloak:
+    category: CLOAKS
+    display: "&#7DD3FCПлащ Северного Ветра"
+    icon: BLUE_ICE
+    permission: "cosmetics.cloaks.frost_cloak"
+    rarity: WINTER
+    obtain-type: SHOP
+    price: 2900
+    obtain-note: "Морозная мантия северного сияния"
+    shape: FROST_CLOAK
+    primary-color: "#7DD3FC"
+    secondary-color: "#E0F2FE"
+    accent-particle: SNOWFLAKE
+    scale: 1.0
+
+  volcanic_cloak:
+    category: CLOAKS
+    display: "&#FF4500Мантия Извержения"
+    icon: MAGMA_BLOCK
+    permission: "cosmetics.cloaks.volcanic_cloak"
+    rarity: VOLCANIC
+    obtain-type: SHOP
+    price: 3600
+    obtain-note: "Пылающий лавовый плащ вулкана"
+    shape: FLAME_CLOAK
+    primary-color: "#FF4500"
+    secondary-color: "#FACC15"
+    accent-particle: FLAME
+    scale: 1.0
+
+  cosmic_cloak:
+    category: CLOAKS
+    display: "&#818CF8Звёздный Плащ Космоса"
+    icon: AMETHYST_CLUSTER
+    permission: "cosmetics.cloaks.cosmic_cloak"
+    rarity: COSMIC
+    obtain-type: SHOP
+    price: 3900
+    obtain-note: "Мерцающий плащ ночного неба"
+    shape: STARLIGHT_CLOAK
+    primary-color: "#818CF8"
+    secondary-color: "#F472B6"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  abyssal_cloak:
+    category: CLOAKS
+    display: "&#0EA5E9Плащ Морских Глубин"
+    icon: HEART_OF_THE_SEA
+    permission: "cosmetics.cloaks.abyssal_cloak"
+    rarity: ABYSSAL
+    obtain-type: SHOP
+    price: 3300
+    obtain-note: "Переливающийся плащ океанских течений"
+    shape: FROST_CLOAK
+    primary-color: "#0EA5E9"
+    secondary-color: "#0F172A"
+    accent-particle: WATER_SPLASH
+    scale: 1.0
+
+  toxic_cloak:
+    category: CLOAKS
+    display: "&#84CC16Плащ Кислотного Тумана"
+    icon: EMERALD
+    permission: "cosmetics.cloaks.toxic_cloak"
+    rarity: TOXIC
+    obtain-type: SHOP
+    price: 3000
+    obtain-note: "Ядовито-неоновая мантия"
+    shape: SHADOW_CLOAK
+    primary-color: "#84CC16"
+    secondary-color: "#1A2E05"
+    accent-particle: SLIME
+    scale: 1.0
+
+  celestial_cloak:
+    category: CLOAKS
+    display: "&#FEF08AМантия Солнечного Света"
+    icon: SUNFLOWER
+    permission: "cosmetics.cloaks.celestial_cloak"
+    rarity: CELESTIAL
+    obtain-type: SHOP
+    price: 4600
+    obtain-note: "Ослепительный золотой плащ Серафима"
+    shape: ROYAL_CLOAK
+    primary-color: "#FEF08A"
+    secondary-color: "#FFFFFF"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  forbidden_cloak:
+    category: CLOAKS
+    display: "&#DC2626Запретная Мантия Тьмы"
+    icon: WITHER_ROSE
+    permission: "cosmetics.cloaks.forbidden_cloak"
+    rarity: FORBIDDEN
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Тёмно-кровавая мантия проклятых"
+    shape: SHADOW_CLOAK
+    primary-color: "#DC2626"
+    secondary-color: "#09090B"
+    accent-particle: SOUL_FIRE_FLAME
+    scale: 1.0
+
+  common_cat_ears:
+    category: HALOS
+    display: "&#B8C4D0Серые Кошачьи Ушки"
+    icon: IRON_NUGGET
+    permission: "cosmetics.halos.common_cat_ears"
+    rarity: COMMON
+    obtain-type: SHOP
+    price: 850
+    obtain-note: "Милые светящиеся кошачьи ушки"
+    shape: CAT_EARS
+    primary-color: "#CBD5E1"
+    secondary-color: "#F4A7B9"
+    accent-particle: NONE
+    scale: 1.0
+
+  sakura_cat_ears:
+    category: HALOS
+    display: "&#F4A7B9Кошачьи Ушки Сакуры"
+    icon: PINK_TULIP
+    permission: "cosmetics.halos.sakura_cat_ears"
+    rarity: SAKURA
+    obtain-type: SHOP
+    price: 2200
+    obtain-note: "Нежно-розовые ушки с лепестками"
+    shape: CAT_EARS
+    primary-color: "#F4A7B9"
+    secondary-color: "#FFFFFF"
+    accent-particle: CHERRY_LEAVES
+    scale: 1.0
+
+  cyber_cat_ears:
+    category: HALOS
+    display: "&#22D3EEНеоновые Кибер-Ушки"
+    icon: DIAMOND
+    permission: "cosmetics.halos.cyber_cat_ears"
+    rarity: CYBER
+    obtain-type: SHOP
+    price: 2800
+    obtain-note: "Киберпанк ушки с электроискрами"
+    shape: CAT_EARS
+    primary-color: "#22D3EE"
+    secondary-color: "#F472B6"
+    accent-particle: ELECTRIC_SPARK
+    scale: 1.0
+
+  golden_halo:
+    category: HALOS
+    display: "&#FFE57FСвятой Золотой Нимб"
+    icon: SUNFLOWER
+    permission: "cosmetics.halos.golden_halo"
+    rarity: RARE
+    obtain-type: SHOP
+    price: 1800
+    obtain-note: "Классический сияющий золотой нимб"
+    shape: GOLDEN_HALO
+    primary-color: "#FFE57F"
+    secondary-color: "#FFFFFF"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  royal_crown:
+    category: HALOS
+    display: "&#FFD700Корона Императора"
+    icon: GOLDEN_HELMET
+    permission: "cosmetics.halos.royal_crown"
+    rarity: LEGENDARY
+    obtain-type: SHOP
+    price: 4100
+    obtain-note: "Величественная золотая корона с камнями"
+    shape: ROYAL_CROWN
+    primary-color: "#FFD700"
+    secondary-color: "#F43F5E"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  demon_horns:
+    category: HALOS
+    display: "&#EF4444Огненные Рога Дьявола"
+    icon: BLAZE_ROD
+    permission: "cosmetics.halos.demon_horns"
+    rarity: EPIC
+    obtain-type: SHOP
+    price: 2900
+    obtain-note: "Изогнутые алые рога над головой"
+    shape: DEMON_HORNS
+    primary-color: "#EF4444"
+    secondary-color: "#450A0A"
+    accent-particle: FLAME
+    scale: 1.0
+
+  sakura_wreath:
+    category: HALOS
+    display: "&#F4A7B9Венок Нежной Сакуры"
+    icon: PINK_PETALS
+    permission: "cosmetics.halos.sakura_wreath"
+    rarity: SAKURA
+    obtain-type: SHOP
+    price: 2400
+    obtain-note: "Цветочный венок из сакуры"
+    shape: SAKURA_WREATH
+    primary-color: "#F4A7B9"
+    secondary-color: "#FFFFFF"
+    accent-particle: CHERRY_LEAVES
+    scale: 1.0
+
+  winter_crystal_crown:
+    category: HALOS
+    display: "&#7DD3FCКорона Снежной Королевы"
+    icon: PACKED_ICE
+    permission: "cosmetics.halos.winter_crystal_crown"
+    rarity: WINTER
+    obtain-type: SHOP
+    price: 3300
+    obtain-note: "Парящие ледяные кристаллы вокруг головы"
+    shape: FLOATING_CRYSTAL_CROWN
+    primary-color: "#7DD3FC"
+    secondary-color: "#FFFFFF"
+    accent-particle: SNOWFLAKE
+    scale: 1.0
+
+  volcanic_flame_crest:
+    category: HALOS
+    display: "&#FF4500Гребень Вулкана"
+    icon: MAGMA_BLOCK
+    permission: "cosmetics.halos.volcanic_flame_crest"
+    rarity: VOLCANIC
+    obtain-type: SHOP
+    price: 3500
+    obtain-note: "Пылающий огненный гребень"
+    shape: FLAME_CREST
+    primary-color: "#FF4500"
+    secondary-color: "#FACC15"
+    accent-particle: FLAME
+    scale: 1.0
+
+  cosmic_double_halo:
+    category: HALOS
+    display: "&#818CF8Двойной Нимб Галактики"
+    icon: ENDER_EYE
+    permission: "cosmetics.halos.cosmic_double_halo"
+    rarity: COSMIC
+    obtain-type: SHOP
+    price: 4100
+    obtain-note: "Два скрещённых звёздных нимба"
+    shape: DOUBLE_HALO
+    primary-color: "#818CF8"
+    secondary-color: "#38BDF8"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  abyssal_crown:
+    category: HALOS
+    display: "&#0EA5E9Корона Посейдона"
+    icon: TRIDENT
+    permission: "cosmetics.halos.abyssal_crown"
+    rarity: ABYSSAL
+    obtain-type: SHOP
+    price: 3800
+    obtain-note: "Парящие морские кристаллы"
+    shape: FLOATING_CRYSTAL_CROWN
+    primary-color: "#0EA5E9"
+    secondary-color: "#A5F3FC"
+    accent-particle: WATER_SPLASH
+    scale: 1.0
+
+  toxic_horns:
+    category: HALOS
+    display: "&#84CC16Рога Ядовитого Зверя"
+    icon: SLIME_BALL
+    permission: "cosmetics.halos.toxic_horns"
+    rarity: TOXIC
+    obtain-type: SHOP
+    price: 3100
+    obtain-note: "Кислотно-зелёные рога мутанта"
+    shape: DEMON_HORNS
+    primary-color: "#84CC16"
+    secondary-color: "#1A2E05"
+    accent-particle: SLIME
+    scale: 1.0
+
+  halloween_flame_crest:
+    category: HALOS
+    display: "&#FB923CГребень Тыквенного Огня"
+    icon: CARVED_PUMPKIN
+    permission: "cosmetics.halos.halloween_flame_crest"
+    rarity: HALLOWEEN
+    obtain-type: SHOP
+    price: 3200
+    obtain-note: "Оранжево-фиолетовый гребень Хэллоуина"
+    shape: FLAME_CREST
+    primary-color: "#FB923C"
+    secondary-color: "#7C3AED"
+    accent-particle: SOUL_FIRE_FLAME
+    scale: 1.0
+
+  celestial_double_halo:
+    category: HALOS
+    display: "&#FEF08AБожественный Двойной Нимб"
+    icon: NETHER_STAR
+    permission: "cosmetics.halos.celestial_double_halo"
+    rarity: CELESTIAL
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Двойной нимб Высшего Серафима"
+    shape: DOUBLE_HALO
+    primary-color: "#FEF08A"
+    secondary-color: "#FFFFFF"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  secret_prism_ears:
+    category: HALOS
+    display: "&#F43F5EСекретные Призма-Ушки"
+    icon: ECHO_SHARD
+    permission: "cosmetics.halos.secret_prism_ears"
+    rarity: SECRET
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Редчайшие призматические ушки"
+    shape: CAT_EARS
+    primary-color: "#F43F5E"
+    secondary-color: "#22D3EE"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  forbidden_double_halo:
+    category: HALOS
+    display: "&#DC2626Проклятый Двойной Нимб"
+    icon: WITHER_ROSE
+    permission: "cosmetics.halos.forbidden_double_halo"
+    rarity: FORBIDDEN
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Двойной кровавый нимб Бездны"
+    shape: DOUBLE_HALO
+    primary-color: "#DC2626"
+    secondary-color: "#18181B"
+    accent-particle: SOUL_FIRE_FLAME
+    scale: 1.0
+
+  common_wind_pulse:
+    category: AURAS
+    display: "&#B8C4D0Пульс Ветра"
+    icon: LINGERING_POTION
+    permission: "cosmetics.auras.common_wind_pulse"
+    rarity: COMMON
+    obtain-type: SHOP
+    price: 900
+    obtain-note: "Лёгкие поднимающиеся кольца ветра"
+    shape: PULSE_RINGS
+    primary-color: "#CBD5E1"
+    secondary-color: "#FFFFFF"
+    accent-particle: NONE
+    scale: 1.0
+
+  dna_helix_aura:
+    category: AURAS
+    display: "&#A8E6CFДвойная Спираль Эфира"
+    icon: LINGERING_POTION
+    permission: "cosmetics.auras.dna_helix_aura"
+    rarity: RARE
+    obtain-type: SHOP
+    price: 2200
+    obtain-note: "Магическая спираль ДНК вокруг тела"
+    shape: DNA_HELIX
+    primary-color: "#A8E6CF"
+    secondary-color: "#38BDF8"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  arcane_rune_aura:
+    category: AURAS
+    display: "&#C4B5FDМагическая Руна Архимага"
+    icon: LINGERING_POTION
+    permission: "cosmetics.auras.arcane_rune_aura"
+    rarity: EPIC
+    obtain-type: SHOP
+    price: 2900
+    obtain-note: "Вращающийся рунический круг под ногами"
+    shape: ARCANE_RUNE
+    primary-color: "#C4B5FD"
+    secondary-color: "#FFFFFF"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  cherry_vortex_aura:
+    category: AURAS
+    display: "&#F4A7B9Вихрь Сакуры"
+    icon: LINGERING_POTION
+    permission: "cosmetics.auras.cherry_vortex_aura"
+    rarity: SAKURA
+    obtain-type: SHOP
+    price: 3100
+    obtain-note: "Кружащийся вихрь розовых лепестков"
+    shape: CHERRY_VORTEX
+    primary-color: "#F4A7B9"
+    secondary-color: "#FFFFFF"
+    accent-particle: CHERRY_LEAVES
+    scale: 1.0
+
+  winter_galaxy_aura:
+    category: AURAS
+    display: "&#7DD3FCСнежная Галактика"
+    icon: LINGERING_POTION
+    permission: "cosmetics.auras.winter_galaxy_aura"
+    rarity: WINTER
+    obtain-type: SHOP
+    price: 3300
+    obtain-note: "Четырёхрукавная ледяная спираль"
+    shape: GALAXY_SPIRAL
+    primary-color: "#7DD3FC"
+    secondary-color: "#FFFFFF"
+    accent-particle: SNOWFLAKE
+    scale: 1.0
+
+  cyber_pulse_aura:
+    category: AURAS
+    display: "&#22D3EEКибер-Сканер"
+    icon: LINGERING_POTION
+    permission: "cosmetics.auras.cyber_pulse_aura"
+    rarity: CYBER
+    obtain-type: SHOP
+    price: 3500
+    obtain-note: "Неоновые сканирующие кольца"
+    shape: PULSE_RINGS
+    primary-color: "#22D3EE"
+    secondary-color: "#A855F7"
+    accent-particle: ELECTRIC_SPARK
+    scale: 1.0
+
+  halloween_pentagram:
+    category: AURAS
+    display: "&#FB923CВедьмин Круг Хэллоуина"
+    icon: LINGERING_POTION
+    permission: "cosmetics.auras.halloween_pentagram"
+    rarity: HALLOWEEN
+    obtain-type: SHOP
+    price: 3600
+    obtain-note: "Пятиконечная звезда Хэллоуина на земле"
+    shape: PENTAGRAM_CIRCLE
+    primary-color: "#FB923C"
+    secondary-color: "#7C3AED"
+    accent-particle: SOUL_FIRE_FLAME
+    scale: 1.0
+
+  volcanic_tornado:
+    category: AURAS
+    display: "&#FF4500Торнадо Извержения"
+    icon: LINGERING_POTION
+    permission: "cosmetics.auras.volcanic_tornado"
+    rarity: VOLCANIC
+    obtain-type: SHOP
+    price: 4100
+    obtain-note: "Пылающий вулканический смерч"
+    shape: FLAME_TORNADO
+    primary-color: "#FF4500"
+    secondary-color: "#FACC15"
+    accent-particle: FLAME
+    scale: 1.0
+
+  cosmic_galaxy:
+    category: AURAS
+    display: "&#818CF8Спираль Млечного Пути"
+    icon: LINGERING_POTION
+    permission: "cosmetics.auras.cosmic_galaxy"
+    rarity: COSMIC
+    obtain-type: SHOP
+    price: 4400
+    obtain-note: "Вращающаяся галактика под ногами"
+    shape: GALAXY_SPIRAL
+    primary-color: "#818CF8"
+    secondary-color: "#F472B6"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  abyssal_whirlpool:
+    category: AURAS
+    display: "&#0EA5E9Водоворот Глубин"
+    icon: LINGERING_POTION
+    permission: "cosmetics.auras.abyssal_whirlpool"
+    rarity: ABYSSAL
+    obtain-type: SHOP
+    price: 3600
+    obtain-note: "Глубинный океанский вихрь"
+    shape: GALAXY_SPIRAL
+    primary-color: "#0EA5E9"
+    secondary-color: "#0F172A"
+    accent-particle: WATER_SPLASH
+    scale: 1.0
+
+  toxic_pentagram:
+    category: AURAS
+    display: "&#84CC16Био-Печать Токсина"
+    icon: LINGERING_POTION
+    permission: "cosmetics.auras.toxic_pentagram"
+    rarity: TOXIC
+    obtain-type: SHOP
+    price: 3400
+    obtain-note: "Кислотная пентаграмма на земле"
+    shape: PENTAGRAM_CIRCLE
+    primary-color: "#84CC16"
+    secondary-color: "#1A2E05"
+    accent-particle: SLIME
+    scale: 1.0
+
+  celestial_star:
+    category: AURAS
+    display: "&#FEF08AЗвезда Серафима"
+    icon: LINGERING_POTION
+    permission: "cosmetics.auras.celestial_star"
+    rarity: CELESTIAL
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Сияющая небесная пентаграмма"
+    shape: PENTAGRAM_CIRCLE
+    primary-color: "#FEF08A"
+    secondary-color: "#FFFFFF"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  secret_time_pulse:
+    category: AURAS
+    display: "&#F43F5EСекретный Импульс Времени"
+    icon: LINGERING_POTION
+    permission: "cosmetics.auras.secret_time_pulse"
+    rarity: SECRET
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Пульсирующие кольца иного измерения"
+    shape: PULSE_RINGS
+    primary-color: "#F43F5E"
+    secondary-color: "#22D3EE"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  forbidden_pentagram:
+    category: AURAS
+    display: "&#DC2626Запретная Пентаграмма"
+    icon: LINGERING_POTION
+    permission: "cosmetics.auras.forbidden_pentagram"
+    rarity: FORBIDDEN
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Проклятая печать тёмной бездны"
+    shape: PENTAGRAM_CIRCLE
+    primary-color: "#DC2626"
+    secondary-color: "#09090B"
+    accent-particle: SOUL_FIRE_FLAME
+    scale: 1.0
+
+  common_silver_shields:
+    category: ORBITS
+    display: "&#B8C4D0Серебряные Щиты"
+    icon: IRON_INGOT
+    permission: "cosmetics.orbits.common_silver_shields"
+    rarity: COMMON
+    obtain-type: SHOP
+    price: 950
+    obtain-note: "Три вращающихся серебряных щита"
+    shape: GUARDIAN_SHIELDS
+    primary-color: "#CBD5E1"
+    secondary-color: "#FFFFFF"
+    accent-particle: NONE
+    scale: 1.0
+
+  atomic_rings_orbit:
+    category: ORBITS
+    display: "&#8EDCE8Квантовые Орбиты"
+    icon: HEART_OF_THE_SEA
+    permission: "cosmetics.orbits.atomic_rings_orbit"
+    rarity: RARE
+    obtain-type: SHOP
+    price: 2100
+    obtain-note: "Три наклонных атомных кольца"
+    shape: ATOMIC_RINGS
+    primary-color: "#8EDCE8"
+    secondary-color: "#FFFFFF"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  fairy_wisps_orbit:
+    category: ORBITS
+    display: "&#F4A7B9Духи-Светлячки"
+    icon: GLOWSTONE_DUST
+    permission: "cosmetics.orbits.fairy_wisps_orbit"
+    rarity: SAKURA
+    obtain-type: SHOP
+    price: 2600
+    obtain-note: "Три порхающих духа со шлейфом"
+    shape: FAIRY_WISPS
+    primary-color: "#F4A7B9"
+    secondary-color: "#FFFFFF"
+    accent-particle: CHERRY_LEAVES
+    scale: 1.0
+
+  yin_yang_orbit:
+    category: ORBITS
+    display: "&#E2E8F0Орбита Инь-Ян"
+    icon: ENDER_PEARL
+    permission: "cosmetics.orbits.yin_yang_orbit"
+    rarity: EPIC
+    obtain-type: SHOP
+    price: 3000
+    obtain-note: "Гармония света и тьмы вокруг вас"
+    shape: YIN_YANG_ORBIT
+    primary-color: "#FFFFFF"
+    secondary-color: "#18181B"
+    accent-particle: NONE
+    scale: 1.0
+
+  planetary_orbit:
+    category: ORBITS
+    display: "&#818CF8Солнечная Система"
+    icon: ENDER_EYE
+    permission: "cosmetics.orbits.planetary_orbit"
+    rarity: COSMIC
+    obtain-type: SHOP
+    price: 4200
+    obtain-note: "Мини-планеты на орбите вокруг тела"
+    shape: PLANETARY_ORBIT
+    primary-color: "#818CF8"
+    secondary-color: "#FACC15"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  volcanic_meteors:
+    category: ORBITS
+    display: "&#FF4500Лавовые Метеоры"
+    icon: FIRE_CHARGE
+    permission: "cosmetics.orbits.volcanic_meteors"
+    rarity: VOLCANIC
+    obtain-type: SHOP
+    price: 3900
+    obtain-note: "Два пылающих метеора с хвостами"
+    shape: MINI_METEORS
+    primary-color: "#FF4500"
+    secondary-color: "#FACC15"
+    accent-particle: FLAME
+    scale: 1.0
+
+  abyssal_shields:
+    category: ORBITS
+    display: "&#0EA5E9Щиты Атлантиды"
+    icon: NAUTILUS_SHELL
+    permission: "cosmetics.orbits.abyssal_shields"
+    rarity: ABYSSAL
+    obtain-type: SHOP
+    price: 3500
+    obtain-note: "Три водных энерго-щита"
+    shape: GUARDIAN_SHIELDS
+    primary-color: "#0EA5E9"
+    secondary-color: "#A5F3FC"
+    accent-particle: WATER_SPLASH
+    scale: 1.0
+
+  toxic_meteors:
+    category: ORBITS
+    display: "&#84CC16Ядовитые Кометы"
+    icon: SLIME_BALL
+    permission: "cosmetics.orbits.toxic_meteors"
+    rarity: TOXIC
+    obtain-type: SHOP
+    price: 3100
+    obtain-note: "Кислотные кометы вокруг игрока"
+    shape: MINI_METEORS
+    primary-color: "#84CC16"
+    secondary-color: "#FACC15"
+    accent-particle: SLIME
+    scale: 1.0
+
+  cyber_shields:
+    category: ORBITS
+    display: "&#22D3EEГоло-Щиты Киберпанка"
+    icon: PRISMARINE_CRYSTALS
+    permission: "cosmetics.orbits.cyber_shields"
+    rarity: CYBER
+    obtain-type: SHOP
+    price: 3700
+    obtain-note: "Неоновые защитные барьеры"
+    shape: GUARDIAN_SHIELDS
+    primary-color: "#22D3EE"
+    secondary-color: "#A855F7"
+    accent-particle: ELECTRIC_SPARK
+    scale: 1.0
+
+  celestial_shields:
+    category: ORBITS
+    display: "&#FEF08AЩиты Архангела"
+    icon: SHIELD
+    permission: "cosmetics.orbits.celestial_shields"
+    rarity: CELESTIAL
+    obtain-type: SHOP
+    price: 4700
+    obtain-note: "Золотые небесные щиты света"
+    shape: GUARDIAN_SHIELDS
+    primary-color: "#FEF08A"
+    secondary-color: "#FFFFFF"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  secret_prism_shields:
+    category: ORBITS
+    display: "&#F43F5EСекретные Эгиды"
+    icon: ECHO_SHARD
+    permission: "cosmetics.orbits.secret_prism_shields"
+    rarity: SECRET
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Призматические щиты из тайных кейсов"
+    shape: GUARDIAN_SHIELDS
+    primary-color: "#F43F5E"
+    secondary-color: "#22D3EE"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  forbidden_meteors:
+    category: ORBITS
+    display: "&#DC2626Кровавые Метеоры Бездны"
+    icon: WITHER_ROSE
+    permission: "cosmetics.orbits.forbidden_meteors"
+    rarity: FORBIDDEN
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Запретные багровые метеоры"
+    shape: MINI_METEORS
+    primary-color: "#DC2626"
+    secondary-color: "#18181B"
+    accent-particle: SOUL_FIRE_FLAME
+    scale: 1.0
+
+  common_notes_trail:
+    category: TRAILS
+    display: "&#B8C4D0Музыкальные Ноты"
+    icon: POTION
+    permission: "cosmetics.trails.common_notes_trail"
+    rarity: COMMON
+    obtain-type: SHOP
+    price: 800
+    obtain-note: "Разноцветные нотки при ходьбе"
+    shape: TRAIL_NOTES
+    primary-color: "#CBD5E1"
+    secondary-color: "#FFFFFF"
+    accent-particle: NOTE
+    scale: 1.0
+
+  hearts_trail:
+    category: TRAILS
+    display: "&#FF6B81След Сердечек"
+    icon: POTION
+    permission: "cosmetics.trails.hearts_trail"
+    rarity: RARE
+    obtain-type: SHOP
+    price: 1600
+    obtain-note: "Розовые сердечки за шагами"
+    shape: TRAIL_HEARTS
+    primary-color: "#FF6B81"
+    secondary-color: "#FFFFFF"
+    accent-particle: HEART
+    scale: 1.0
+
+  rainbow_trail:
+    category: TRAILS
+    display: "&#FF9AA2Радужный Шлейф"
+    icon: POTION
+    permission: "cosmetics.trails.rainbow_trail"
+    rarity: LEGENDARY
+    obtain-type: SHOP
+    price: 3900
+    obtain-note: "Переливающаяся радуга при беге"
+    shape: TRAIL_RAINBOW
+    primary-color: "#FF9AA2"
+    secondary-color: "#38BDF8"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  sakura_trail:
+    category: TRAILS
+    display: "&#F4A7B9Лепестки Сакуры"
+    icon: POTION
+    permission: "cosmetics.trails.sakura_trail"
+    rarity: SAKURA
+    obtain-type: SHOP
+    price: 2200
+    obtain-note: "Дорожка нежных розовых лепестков"
+    shape: TRAIL_SAKURA
+    primary-color: "#F4A7B9"
+    secondary-color: "#FFFFFF"
+    accent-particle: CHERRY_LEAVES
+    scale: 1.0
+
+  winter_frost_trail:
+    category: TRAILS
+    display: "&#7DD3FCМорозный След"
+    icon: POTION
+    permission: "cosmetics.trails.winter_frost_trail"
+    rarity: WINTER
+    obtain-type: SHOP
+    price: 2300
+    obtain-note: "Снежинки и ледяная пыль"
+    shape: TRAIL_FROST
+    primary-color: "#7DD3FC"
+    secondary-color: "#FFFFFF"
+    accent-particle: SNOWFLAKE
+    scale: 1.0
+
+  volcanic_lava_trail:
+    category: TRAILS
+    display: "&#FF4500След Раскалённой Лавы"
+    icon: POTION
+    permission: "cosmetics.trails.volcanic_lava_trail"
+    rarity: VOLCANIC
+    obtain-type: SHOP
+    price: 2800
+    obtain-note: "Огненные искры и лава под ногами"
+    shape: TRAIL_FLAME
+    primary-color: "#FF4500"
+    secondary-color: "#FACC15"
+    accent-particle: LAVA
+    scale: 1.0
+
+  cosmic_stardust_trail:
+    category: TRAILS
+    display: "&#818CF8След Звёздной Пыли"
+    icon: POTION
+    permission: "cosmetics.trails.cosmic_stardust_trail"
+    rarity: COSMIC
+    obtain-type: SHOP
+    price: 3100
+    obtain-note: "Галактический звёздный шлейф"
+    shape: TRAIL_RAINBOW
+    primary-color: "#818CF8"
+    secondary-color: "#38BDF8"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  abyssal_foam_trail:
+    category: TRAILS
+    display: "&#0EA5E9След Морской Пены"
+    icon: POTION
+    permission: "cosmetics.trails.abyssal_foam_trail"
+    rarity: ABYSSAL
+    obtain-type: SHOP
+    price: 2500
+    obtain-note: "Брызги океана за шагами"
+    shape: TRAIL_FROST
+    primary-color: "#0EA5E9"
+    secondary-color: "#A5F3FC"
+    accent-particle: WATER_SPLASH
+    scale: 1.0
+
+  toxic_acid_trail:
+    category: TRAILS
+    display: "&#84CC16Кислотные Следы"
+    icon: POTION
+    permission: "cosmetics.trails.toxic_acid_trail"
+    rarity: TOXIC
+    obtain-type: SHOP
+    price: 2400
+    obtain-note: "Ядовито-зелёные следы"
+    shape: TRAIL_NOTES
+    primary-color: "#84CC16"
+    secondary-color: "#22C55E"
+    accent-particle: SLIME
+    scale: 1.0
+
+  cyber_neon_trail:
+    category: TRAILS
+    display: "&#22D3EEНеоновая Дорожка"
+    icon: POTION
+    permission: "cosmetics.trails.cyber_neon_trail"
+    rarity: CYBER
+    obtain-type: SHOP
+    price: 2700
+    obtain-note: "Электрический кибер-след"
+    shape: TRAIL_NOTES
+    primary-color: "#22D3EE"
+    secondary-color: "#A855F7"
+    accent-particle: ELECTRIC_SPARK
+    scale: 1.0
+
+  celestial_sun_trail:
+    category: TRAILS
+    display: "&#FEF08AСлед Солнечных Лучей"
+    icon: POTION
+    permission: "cosmetics.trails.celestial_sun_trail"
+    rarity: CELESTIAL
+    obtain-type: SHOP
+    price: 3400
+    obtain-note: "Золотой свет за каждым шагом"
+    shape: TRAIL_HEARTS
+    primary-color: "#FEF08A"
+    secondary-color: "#FFFFFF"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  forbidden_ash_trail:
+    category: TRAILS
+    display: "&#DC2626След Запретного Пепла"
+    icon: POTION
+    permission: "cosmetics.trails.forbidden_ash_trail"
+    rarity: FORBIDDEN
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Багровый пепел и огоньки душ"
+    shape: TRAIL_FLAME
+    primary-color: "#DC2626"
+    secondary-color: "#18181B"
+    accent-particle: SOUL_FIRE_FLAME
+    scale: 1.0
+
+  pet_rabbit:
+    category: PETS
+    display: "&#F8FAFCБелый Крольчонок"
+    icon: RABBIT_SPAWN_EGG
+    permission: "cosmetics.pets.pet_rabbit"
+    rarity: COMMON
+    obtain-type: SHOP
+    price: 1200
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: NONE
+    scale: 1.0
+    pet-entity: "RABBIT"
+    pet-variant: "WHITE"
+    pet-flying: false
+
+  pet_wolf:
+    category: PETS
+    display: "&#CBD5E1Мини-Волчонок"
+    icon: WOLF_SPAWN_EGG
+    permission: "cosmetics.pets.pet_wolf"
+    rarity: COMMON
+    obtain-type: SHOP
+    price: 1400
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: NONE
+    scale: 1.0
+    pet-entity: "WOLF"
+    pet-variant: ""
+    pet-flying: false
+
+  pet_bee:
+    category: PETS
+    display: "&#FDE047Мини-Пчёлка"
+    icon: BEE_SPAWN_EGG
+    permission: "cosmetics.pets.pet_bee"
+    rarity: RARE
+    obtain-type: SHOP
+    price: 2000
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: VILLAGER_HAPPY
+    scale: 1.0
+    pet-entity: "BEE"
+    pet-variant: ""
+    pet-flying: true
+
+  pet_panda:
+    category: PETS
+    display: "&#F8FAFCМини-Панда Бамбучок"
+    icon: PANDA_SPAWN_EGG
+    permission: "cosmetics.pets.pet_panda"
+    rarity: EPIC
+    obtain-type: SHOP
+    price: 3000
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: HEART
+    scale: 1.0
+    pet-entity: "PANDA"
+    pet-variant: "PLAYFUL"
+    pet-flying: false
+
+  pet_panda_brown:
+    category: PETS
+    display: "&#D97706Редкая Коричневая Панда"
+    icon: PANDA_SPAWN_EGG
+    permission: "cosmetics.pets.pet_panda_brown"
+    rarity: LEGENDARY
+    obtain-type: SHOP
+    price: 5500
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: END_ROD
+    scale: 1.0
+    pet-entity: "PANDA"
+    pet-variant: "BROWN"
+    pet-flying: false
+
+  pet_fox_red:
+    category: PETS
+    display: "&#FB923CРыжая Лисичка"
+    icon: FOX_SPAWN_EGG
+    permission: "cosmetics.pets.pet_fox_red"
+    rarity: RARE
+    obtain-type: SHOP
+    price: 2200
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: NONE
+    scale: 1.0
+    pet-entity: "FOX"
+    pet-variant: "RED"
+    pet-flying: false
+
+  pet_fox_snow:
+    category: PETS
+    display: "&#BAE6FDСнежная Белая Лисичка"
+    icon: FOX_SPAWN_EGG
+    permission: "cosmetics.pets.pet_fox_snow"
+    rarity: WINTER
+    obtain-type: SHOP
+    price: 3300
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: SNOWFLAKE
+    scale: 1.0
+    pet-entity: "FOX"
+    pet-variant: "SNOW"
+    pet-flying: false
+
+  pet_polar_bear:
+    category: PETS
+    display: "&#7DD3FCБелый Медвежонок"
+    icon: POLAR_BEAR_SPAWN_EGG
+    permission: "cosmetics.pets.pet_polar_bear"
+    rarity: WINTER
+    obtain-type: SHOP
+    price: 3400
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: SNOWFLAKE
+    scale: 1.0
+    pet-entity: "POLAR_BEAR"
+    pet-variant: ""
+    pet-flying: false
+
+  pet_axolotl_pink:
+    category: PETS
+    display: "&#F4A7B9Розовый Аксолотль"
+    icon: AXOLOTL_SPAWN_EGG
+    permission: "cosmetics.pets.pet_axolotl_pink"
+    rarity: SAKURA
+    obtain-type: SHOP
+    price: 3200
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: CHERRY_LEAVES
+    scale: 1.0
+    pet-entity: "AXOLOTL"
+    pet-variant: "LUCY"
+    pet-flying: false
+
+  pet_axolotl_blue:
+    category: PETS
+    display: "&#818CF8Космический Синий Аксолотль"
+    icon: AXOLOTL_SPAWN_EGG
+    permission: "cosmetics.pets.pet_axolotl_blue"
+    rarity: COSMIC
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: END_ROD
+    scale: 1.0
+    pet-entity: "AXOLOTL"
+    pet-variant: "BLUE"
+    pet-flying: false
+
+  pet_cat_black:
+    category: PETS
+    display: "&#FB923CХэллоуинский Чёрный Котёнок"
+    icon: CAT_SPAWN_EGG
+    permission: "cosmetics.pets.pet_cat_black"
+    rarity: HALLOWEEN
+    obtain-type: SHOP
+    price: 3500
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: SOUL_FIRE_FLAME
+    scale: 1.0
+    pet-entity: "CAT"
+    pet-variant: "BLACK"
+    pet-flying: false
+
+  pet_parrot_cyber:
+    category: PETS
+    display: "&#22D3EEНеоновый Попугайчик"
+    icon: PARROT_SPAWN_EGG
+    permission: "cosmetics.pets.pet_parrot_cyber"
+    rarity: CYBER
+    obtain-type: SHOP
+    price: 3100
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: ELECTRIC_SPARK
+    scale: 1.0
+    pet-entity: "PARROT"
+    pet-variant: "CYAN"
+    pet-flying: true
+
+  pet_allay:
+    category: PETS
+    display: "&#38BDF8Летающий Дух Эллей"
+    icon: ALLAY_SPAWN_EGG
+    permission: "cosmetics.pets.pet_allay"
+    rarity: MYTHIC
+    obtain-type: SHOP
+    price: 4800
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: END_ROD
+    scale: 1.0
+    pet-entity: "ALLAY"
+    pet-variant: ""
+    pet-flying: true
+
+  pet_frog_toxic:
+    category: PETS
+    display: "&#84CC16Токсичная Лягушка"
+    icon: FROG_SPAWN_EGG
+    permission: "cosmetics.pets.pet_frog_toxic"
+    rarity: TOXIC
+    obtain-type: SHOP
+    price: 2800
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: SLIME
+    scale: 1.0
+    pet-entity: "FROG"
+    pet-variant: "COLD"
+    pet-flying: false
+
+  pet_slime:
+    category: PETS
+    display: "&#A3E635Кислотный Слаймик"
+    icon: SLIME_SPAWN_EGG
+    permission: "cosmetics.pets.pet_slime"
+    rarity: TOXIC
+    obtain-type: SHOP
+    price: 2400
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: SLIME
+    scale: 1.0
+    pet-entity: "SLIME"
+    pet-variant: ""
+    pet-flying: false
+
+  pet_strider:
+    category: PETS
+    display: "&#FF4500Лавовый Страйдер"
+    icon: STRIDER_SPAWN_EGG
+    permission: "cosmetics.pets.pet_strider"
+    rarity: VOLCANIC
+    obtain-type: SHOP
+    price: 3800
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: FLAME
+    scale: 1.0
+    pet-entity: "STRIDER"
+    pet-variant: ""
+    pet-flying: false
+
+  pet_magma_cube:
+    category: PETS
+    display: "&#EA580CМини-Магма Кубик"
+    icon: MAGMA_CUBE_SPAWN_EGG
+    permission: "cosmetics.pets.pet_magma_cube"
+    rarity: VOLCANIC
+    obtain-type: SHOP
+    price: 2900
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: FLAME
+    scale: 1.0
+    pet-entity: "MAGMA_CUBE"
+    pet-variant: ""
+    pet-flying: false
+
+  pet_turtle:
+    category: PETS
+    display: "&#0EA5E9Морская Черепашка"
+    icon: TURTLE_SPAWN_EGG
+    permission: "cosmetics.pets.pet_turtle"
+    rarity: ABYSSAL
+    obtain-type: SHOP
+    price: 2600
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: WATER_SPLASH
+    scale: 1.0
+    pet-entity: "TURTLE"
+    pet-variant: ""
+    pet-flying: false
+
+  pet_camel:
+    category: PETS
+    display: "&#FEF08AЗолотой Верблюжонок"
+    icon: CAMEL_SPAWN_EGG
+    permission: "cosmetics.pets.pet_camel"
+    rarity: CELESTIAL
+    obtain-type: SHOP
+    price: 4200
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: END_ROD
+    scale: 1.0
+    pet-entity: "CAMEL"
+    pet-variant: ""
+    pet-flying: false
+
+  pet_sniffer:
+    category: PETS
+    display: "&#DC2626Древний Запретный Нюхач"
+    icon: SNIFFER_SPAWN_EGG
+    permission: "cosmetics.pets.pet_sniffer"
+    rarity: FORBIDDEN
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Милый мини-питомец бегает или порхает рядом с вами!"
+    shape: MINI_PET
+    primary-color: "#FFFFFF"
+    secondary-color: "#FFD980"
+    accent-particle: SOUL_FIRE_FLAME
+    scale: 1.0
+    pet-entity: "SNIFFER"
+    pet-variant: ""
+    pet-flying: false
+
+  turtle_helmet_set:
+    category: ARMOR
+    display: "&#86EFACЧерепаший Шлем"
+    icon: TURTLE_HELMET
+    permission: "cosmetics.armor.turtle_helmet_set"
+    rarity: COMMON
+    obtain-type: SHOP
+    price: 1100
+    obtain-note: "Стильная косметическая броня для лобби"
+    shape: ARMOR_SET
+    primary-color: "#86EFAC"
+    secondary-color: "#FFFFFF"
+    accent-particle: NONE
+    scale: 1.0
+    helmet: "TURTLE_HELMET"
+    chestplate: "NONE"
+    leggings: "NONE"
+    boots: "NONE"
+    rainbow-armor: false
+
+  rainbow_leather_set:
+    category: ARMOR
+    display: "&#FF9AA2Радужная Броня"
+    icon: NETHER_STAR
+    permission: "cosmetics.armor.rainbow_leather_set"
+    rarity: MYTHIC
+    obtain-type: SHOP
+    price: 5200
+    obtain-note: "Стильная косметическая броня для лобби"
+    shape: ARMOR_SET
+    primary-color: "#FF9AA2"
+    secondary-color: "#38BDF8"
+    accent-particle: NONE
+    scale: 1.0
+    helmet: "LEATHER_HELMET"
+    chestplate: "LEATHER_CHESTPLATE"
+    leggings: "LEATHER_LEGGINGS"
+    boots: "LEATHER_BOOTS"
+    rainbow-armor: true
+
+  sakura_armor_set:
+    category: ARMOR
+    display: "&#F4A7B9Броня Сакуры"
+    icon: PINK_PETALS
+    permission: "cosmetics.armor.sakura_armor_set"
+    rarity: SAKURA
+    obtain-type: SHOP
+    price: 3200
+    obtain-note: "Стильная косметическая броня для лобби"
+    shape: ARMOR_SET
+    primary-color: "#F4A7B9"
+    secondary-color: "#FFFFFF"
+    accent-particle: NONE
+    scale: 1.0
+    helmet: "LEATHER_HELMET"
+    chestplate: "LEATHER_CHESTPLATE"
+    leggings: "LEATHER_LEGGINGS"
+    boots: "LEATHER_BOOTS"
+    rainbow-armor: false
+
+  winter_armor_set:
+    category: ARMOR
+    display: "&#7DD3FCЛедяные Доспехи Севера"
+    icon: PACKED_ICE
+    permission: "cosmetics.armor.winter_armor_set"
+    rarity: WINTER
+    obtain-type: SHOP
+    price: 3500
+    obtain-note: "Стильная косметическая броня для лобби"
+    shape: ARMOR_SET
+    primary-color: "#7DD3FC"
+    secondary-color: "#FFFFFF"
+    accent-particle: NONE
+    scale: 1.0
+    helmet: "LEATHER_HELMET"
+    chestplate: "LEATHER_CHESTPLATE"
+    leggings: "LEATHER_LEGGINGS"
+    boots: "LEATHER_BOOTS"
+    rainbow-armor: false
+
+  cyber_armor_set:
+    category: ARMOR
+    display: "&#22D3EEНеоновая Кибер-Броня"
+    icon: DIAMOND
+    permission: "cosmetics.armor.cyber_armor_set"
+    rarity: CYBER
+    obtain-type: SHOP
+    price: 4100
+    obtain-note: "Стильная косметическая броня для лобби"
+    shape: ARMOR_SET
+    primary-color: "#22D3EE"
+    secondary-color: "#A855F7"
+    accent-particle: NONE
+    scale: 1.0
+    helmet: "LEATHER_HELMET"
+    chestplate: "LEATHER_CHESTPLATE"
+    leggings: "LEATHER_LEGGINGS"
+    boots: "LEATHER_BOOTS"
+    rainbow-armor: false
+
+  volcanic_armor_set:
+    category: ARMOR
+    display: "&#FF4500Броня Вулканического Рыцаря"
+    icon: MAGMA_BLOCK
+    permission: "cosmetics.armor.volcanic_armor_set"
+    rarity: VOLCANIC
+    obtain-type: SHOP
+    price: 4400
+    obtain-note: "Стильная косметическая броня для лобби"
+    shape: ARMOR_SET
+    primary-color: "#FF4500"
+    secondary-color: "#FACC15"
+    accent-particle: NONE
+    scale: 1.0
+    helmet: "LEATHER_HELMET"
+    chestplate: "LEATHER_CHESTPLATE"
+    leggings: "LEATHER_LEGGINGS"
+    boots: "LEATHER_BOOTS"
+    rainbow-armor: false
+
+  cosmic_armor_set:
+    category: ARMOR
+    display: "&#818CF8Космический Скафандр"
+    icon: ENDER_EYE
+    permission: "cosmetics.armor.cosmic_armor_set"
+    rarity: COSMIC
+    obtain-type: SHOP
+    price: 4600
+    obtain-note: "Стильная косметическая броня для лобби"
+    shape: ARMOR_SET
+    primary-color: "#818CF8"
+    secondary-color: "#38BDF8"
+    accent-particle: NONE
+    scale: 1.0
+    helmet: "LEATHER_HELMET"
+    chestplate: "LEATHER_CHESTPLATE"
+    leggings: "LEATHER_LEGGINGS"
+    boots: "LEATHER_BOOTS"
+    rainbow-armor: false
+
+  abyssal_armor_set:
+    category: ARMOR
+    display: "&#0EA5E9Доспехи Атлантиды"
+    icon: PRISMARINE_SHARD
+    permission: "cosmetics.armor.abyssal_armor_set"
+    rarity: ABYSSAL
+    obtain-type: SHOP
+    price: 3900
+    obtain-note: "Стильная косметическая броня для лобби"
+    shape: ARMOR_SET
+    primary-color: "#0EA5E9"
+    secondary-color: "#0F172A"
+    accent-particle: NONE
+    scale: 1.0
+    helmet: "LEATHER_HELMET"
+    chestplate: "LEATHER_CHESTPLATE"
+    leggings: "LEATHER_LEGGINGS"
+    boots: "LEATHER_BOOTS"
+    rainbow-armor: false
+
+  celestial_armor_set:
+    category: ARMOR
+    display: "&#FEF08AСияющие Доспехи Серафима"
+    icon: GOLD_BLOCK
+    permission: "cosmetics.armor.celestial_armor_set"
+    rarity: CELESTIAL
+    obtain-type: SHOP
+    price: 5200
+    obtain-note: "Стильная косметическая броня для лобби"
+    shape: ARMOR_SET
+    primary-color: "#FEF08A"
+    secondary-color: "#FFFFFF"
+    accent-particle: NONE
+    scale: 1.0
+    helmet: "LEATHER_HELMET"
+    chestplate: "LEATHER_CHESTPLATE"
+    leggings: "LEATHER_LEGGINGS"
+    boots: "LEATHER_BOOTS"
+    rainbow-armor: false
+
+  forbidden_armor_set:
+    category: ARMOR
+    display: "&#DC2626Запретные Доспехи Тьмы"
+    icon: WITHER_ROSE
+    permission: "cosmetics.armor.forbidden_armor_set"
+    rarity: FORBIDDEN
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Стильная косметическая броня для лобби"
+    shape: ARMOR_SET
+    primary-color: "#DC2626"
+    secondary-color: "#09090B"
+    accent-particle: NONE
+    scale: 1.0
+    helmet: "LEATHER_HELMET"
+    chestplate: "LEATHER_CHESTPLATE"
+    leggings: "LEATHER_LEGGINGS"
+    boots: "LEATHER_BOOTS"
+    rainbow-armor: false
+
+  kill_sakura_burst:
+    category: KILL_EFFECTS
+    display: "&#F4A7B9Взрыв Лепестков Сакуры"
+    icon: SPLASH_POTION
+    permission: "cosmetics.kill_effects.kill_sakura_burst"
+    rarity: SAKURA
+    obtain-type: SHOP
+    price: 2800
+    obtain-note: "Эпичная анимация при победе над соперником"
+    shape: KILL_SAKURA_BURST
+    primary-color: "#F4A7B9"
+    secondary-color: "#FFFFFF"
+    accent-particle: CHERRY_LEAVES
+    scale: 1.0
+
+  kill_winter_blizzard:
+    category: KILL_EFFECTS
+    display: "&#7DD3FCЛедяной Взрыв"
+    icon: SPLASH_POTION
+    permission: "cosmetics.kill_effects.kill_winter_blizzard"
+    rarity: WINTER
+    obtain-type: SHOP
+    price: 3200
+    obtain-note: "Эпичная анимация при победе над соперником"
+    shape: KILL_SUPERNOVA
+    primary-color: "#7DD3FC"
+    secondary-color: "#FFFFFF"
+    accent-particle: SNOWFLAKE
+    scale: 1.0
+
+  kill_cyber_emp:
+    category: KILL_EFFECTS
+    display: "&#22D3EEЭлектромагнитный Импульс"
+    icon: SPLASH_POTION
+    permission: "cosmetics.kill_effects.kill_cyber_emp"
+    rarity: CYBER
+    obtain-type: SHOP
+    price: 3600
+    obtain-note: "Эпичная анимация при победе над соперником"
+    shape: KILL_LIGHTNING
+    primary-color: "#22D3EE"
+    secondary-color: "#A855F7"
+    accent-particle: ELECTRIC_SPARK
+    scale: 1.0
+
+  kill_halloween_souls:
+    category: KILL_EFFECTS
+    display: "&#FB923CВознесение Душ Хэллоуина"
+    icon: SPLASH_POTION
+    permission: "cosmetics.kill_effects.kill_halloween_souls"
+    rarity: HALLOWEEN
+    obtain-type: SHOP
+    price: 3700
+    obtain-note: "Эпичная анимация при победе над соперником"
+    shape: KILL_SOUL_ASCEND
+    primary-color: "#FB923C"
+    secondary-color: "#7C3AED"
+    accent-particle: SOUL_FIRE_FLAME
+    scale: 1.0
+
+  kill_volcanic_eruption:
+    category: KILL_EFFECTS
+    display: "&#FF4500Извержение Вулкана"
+    icon: SPLASH_POTION
+    permission: "cosmetics.kill_effects.kill_volcanic_eruption"
+    rarity: VOLCANIC
+    obtain-type: SHOP
+    price: 4200
+    obtain-note: "Эпичная анимация при победе над соперником"
+    shape: KILL_SUPERNOVA
+    primary-color: "#FF4500"
+    secondary-color: "#FACC15"
+    accent-particle: FLAME
+    scale: 1.0
+
+  kill_cosmic_supernova:
+    category: KILL_EFFECTS
+    display: "&#818CF8Взрыв Квазара"
+    icon: SPLASH_POTION
+    permission: "cosmetics.kill_effects.kill_cosmic_supernova"
+    rarity: COSMIC
+    obtain-type: SHOP
+    price: 4500
+    obtain-note: "Эпичная анимация при победе над соперником"
+    shape: KILL_SUPERNOVA
+    primary-color: "#818CF8"
+    secondary-color: "#F472B6"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  kill_abyssal_tsunami:
+    category: KILL_EFFECTS
+    display: "&#0EA5E9Удар Левиафана"
+    icon: SPLASH_POTION
+    permission: "cosmetics.kill_effects.kill_abyssal_tsunami"
+    rarity: ABYSSAL
+    obtain-type: SHOP
+    price: 3800
+    obtain-note: "Эпичная анимация при победе над соперником"
+    shape: KILL_LIGHTNING
+    primary-color: "#0EA5E9"
+    secondary-color: "#A5F3FC"
+    accent-particle: WATER_SPLASH
+    scale: 1.0
+
+  kill_toxic_meltdown:
+    category: KILL_EFFECTS
+    display: "&#84CC16Кислотный Взрыв"
+    icon: SPLASH_POTION
+    permission: "cosmetics.kill_effects.kill_toxic_meltdown"
+    rarity: TOXIC
+    obtain-type: SHOP
+    price: 3400
+    obtain-note: "Эпичная анимация при победе над соперником"
+    shape: KILL_SAKURA_BURST
+    primary-color: "#84CC16"
+    secondary-color: "#22C55E"
+    accent-particle: SLIME
+    scale: 1.0
+
+  kill_celestial_smite:
+    category: KILL_EFFECTS
+    display: "&#FEF08AКара Небес"
+    icon: SPLASH_POTION
+    permission: "cosmetics.kill_effects.kill_celestial_smite"
+    rarity: CELESTIAL
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Эпичная анимация при победе над соперником"
+    shape: KILL_LIGHTNING
+    primary-color: "#FEF08A"
+    secondary-color: "#FFFFFF"
+    accent-particle: END_ROD
+    scale: 1.0
+
+  kill_forbidden_reaper:
+    category: KILL_EFFECTS
+    display: "&#DC2626Жатва Запретных Душ"
+    icon: SPLASH_POTION
+    permission: "cosmetics.kill_effects.kill_forbidden_reaper"
+    rarity: FORBIDDEN
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Эпичная анимация при победе над соперником"
+    shape: KILL_SOUL_ASCEND
+    primary-color: "#DC2626"
+    secondary-color: "#18181B"
+    accent-particle: SOUL_FIRE_FLAME
+    scale: 1.0
+
+  title_wanderer:
+    category: TITLES
+    display: "&#B8C4D0Странник"
+    icon: COMPASS
+    permission: "cosmetics.titles.title_wanderer"
+    rarity: COMMON
+    obtain-type: SHOP
+    price: 600
+    obtain-note: "Красивый суффикс рядом с вашим ником в Tab"
+    shape: TAB_TITLE
+    primary-color: "#B8C4D0"
+    secondary-color: "#FFFFFF"
+    accent-particle: NONE
+    scale: 1.0
+    title-suffix: "&8[&#B8C4D0Странник&8]"
+
+  title_duelist:
+    category: TITLES
+    display: "&#8EDCE8Дуэлянт"
+    icon: IRON_SWORD
+    permission: "cosmetics.titles.title_duelist"
+    rarity: RARE
+    obtain-type: SHOP
+    price: 1500
+    obtain-note: "Красивый суффикс рядом с вашим ником в Tab"
+    shape: TAB_TITLE
+    primary-color: "#8EDCE8"
+    secondary-color: "#FFFFFF"
+    accent-particle: NONE
+    scale: 1.0
+    title-suffix: "&8[&#8EDCE8Дуэлянт&8]"
+
+  title_phantom:
+    category: TITLES
+    display: "&#C4B5FDФантом"
+    icon: PHANTOM_MEMBRANE
+    permission: "cosmetics.titles.title_phantom"
+    rarity: EPIC
+    obtain-type: SHOP
+    price: 2400
+    obtain-note: "Красивый суффикс рядом с вашим ником в Tab"
+    shape: TAB_TITLE
+    primary-color: "#C4B5FD"
+    secondary-color: "#FFFFFF"
+    accent-particle: NONE
+    scale: 1.0
+    title-suffix: "&8[&#C4B5FDФантом&8]"
+
+  title_legend:
+    category: TITLES
+    display: "<gradient:#FFD980:#FF8A4C>&lЛегенда</gradient>"
+    icon: GOLD_INGOT
+    permission: "cosmetics.titles.title_legend"
+    rarity: LEGENDARY
+    obtain-type: SHOP
+    price: 4000
+    obtain-note: "Красивый суффикс рядом с вашим ником в Tab"
+    shape: TAB_TITLE
+    primary-color: "#FFD980"
+    secondary-color: "#FF8A4C"
+    accent-particle: NONE
+    scale: 1.0
+    title-suffix: "&8[<gradient:#FFD980:#FF8A4C>Легенда</gradient>&8]"
+
+  title_champion:
+    category: TITLES
+    display: "&#FFD700🏆 Чемпион"
+    icon: TOTEM_OF_UNDYING
+    permission: "cosmetics.titles.title_champion"
+    rarity: LEGENDARY
+    obtain-type: QUEST
+    price: 0
+    obtain-note: "Красивый суффикс рядом с вашим ником в Tab"
+    shape: TAB_TITLE
+    primary-color: "#FFD700"
+    secondary-color: "#FFFFFF"
+    accent-particle: NONE
+    scale: 1.0
+    title-suffix: "&8[&#FFD700🏆 Чемпион&8]"
+
+  title_mythic:
+    category: TITLES
+    display: "<gradient:#F4A7B9:#C4B5FD>&lМифик</gradient>"
+    icon: NETHER_STAR
+    permission: "cosmetics.titles.title_mythic"
+    rarity: MYTHIC
+    obtain-type: SHOP
+    price: 5000
+    obtain-note: "Красивый суффикс рядом с вашим ником в Tab"
+    shape: TAB_TITLE
+    primary-color: "#F4A7B9"
+    secondary-color: "#C4B5FD"
+    accent-particle: NONE
+    scale: 1.0
+    title-suffix: "&8[<gradient:#F4A7B9:#C4B5FD>Мифик</gradient>&8]"
+
+  title_rainbow_vip:
+    category: TITLES
+    display: "<rainbow>★ Радуга</rainbow>"
+    icon: NAME_TAG
+    permission: "cosmetics.titles.title_rainbow_vip"
+    rarity: MYTHIC
+    obtain-type: PRIVILEGE
+    price: 0
+    obtain-note: "Красивый суффикс рядом с вашим ником в Tab"
+    shape: TAB_TITLE
+    primary-color: "#FF9AA2"
+    secondary-color: "#38BDF8"
+    accent-particle: NONE
+    scale: 1.0
+    title-suffix: "&8[<rainbow>★ Радуга</rainbow>&8]"
+
+  title_pumpkin_king:
+    category: TITLES
+    display: "&#FB923C🎃 Тыквенный Король"
+    icon: CARVED_PUMPKIN
+    permission: "cosmetics.titles.title_pumpkin_king"
+    rarity: HALLOWEEN
+    obtain-type: SHOP
+    price: 3200
+    obtain-note: "Красивый суффикс рядом с вашим ником в Tab"
+    shape: TAB_TITLE
+    primary-color: "#FB923C"
+    secondary-color: "#7C3AED"
+    accent-particle: NONE
+    scale: 1.0
+    title-suffix: "&8[&#FB923C🎃 Тыква&8]"
+
+  title_frost_lord:
+    category: TITLES
+    display: "&#7DD3FC❄ Ледяной Лорд"
+    icon: BLUE_ICE
+    permission: "cosmetics.titles.title_frost_lord"
+    rarity: WINTER
+    obtain-type: SHOP
+    price: 3100
+    obtain-note: "Красивый суффикс рядом с вашим ником в Tab"
+    shape: TAB_TITLE
+    primary-color: "#7DD3FC"
+    secondary-color: "#FFFFFF"
+    accent-particle: NONE
+    scale: 1.0
+    title-suffix: "&8[&#7DD3FC❄ Лёд&8]"
+
+  title_sakura_samurai:
+    category: TITLES
+    display: "&#F4A7B9🌸 Самурай Сакуры"
+    icon: CHERRY_SAPLING
+    permission: "cosmetics.titles.title_sakura_samurai"
+    rarity: SAKURA
+    obtain-type: SHOP
+    price: 2900
+    obtain-note: "Красивый суффикс рядом с вашим ником в Tab"
+    shape: TAB_TITLE
+    primary-color: "#F4A7B9"
+    secondary-color: "#FFFFFF"
+    accent-particle: NONE
+    scale: 1.0
+    title-suffix: "&8[&#F4A7B9🌸 Сакура&8]"
+
+  title_cyberpunk:
+    category: TITLES
+    display: "&#22D3EE⚡ Киберпанк"
+    icon: PRISMARINE_CRYSTALS
+    permission: "cosmetics.titles.title_cyberpunk"
+    rarity: CYBER
+    obtain-type: SHOP
+    price: 3500
+    obtain-note: "Красивый суффикс рядом с вашим ником в Tab"
+    shape: TAB_TITLE
+    primary-color: "#22D3EE"
+    secondary-color: "#A855F7"
+    accent-particle: NONE
+    scale: 1.0
+    title-suffix: "&8[&#22D3EE⚡ Кибер&8]"
+
+  title_volcano:
+    category: TITLES
+    display: "<gradient:#FF4500:#FACC15>🔥 Вулкан</gradient>"
+    icon: MAGMA_BLOCK
+    permission: "cosmetics.titles.title_volcano"
+    rarity: VOLCANIC
+    obtain-type: SHOP
+    price: 3900
+    obtain-note: "Красивый суффикс рядом с вашим ником в Tab"
+    shape: TAB_TITLE
+    primary-color: "#FF4500"
+    secondary-color: "#FACC15"
+    accent-particle: NONE
+    scale: 1.0
+    title-suffix: "&8[<gradient:#FF4500:#FACC15>🔥 Вулкан</gradient>&8]"
+
+  title_cosmos:
+    category: TITLES
+    display: "<gradient:#818CF8:#38BDF8>🌌 Космос</gradient>"
+    icon: ENDER_EYE
+    permission: "cosmetics.titles.title_cosmos"
+    rarity: COSMIC
+    obtain-type: SHOP
+    price: 4200
+    obtain-note: "Красивый суффикс рядом с вашим ником в Tab"
+    shape: TAB_TITLE
+    primary-color: "#818CF8"
+    secondary-color: "#38BDF8"
+    accent-particle: NONE
+    scale: 1.0
+    title-suffix: "&8[<gradient:#818CF8:#38BDF8>🌌 Космос</gradient>&8]"
+
+  title_leviathan:
+    category: TITLES
+    display: "&#0EA5E9🌊 Левиафан"
+    icon: TRIDENT
+    permission: "cosmetics.titles.title_leviathan"
+    rarity: ABYSSAL
+    obtain-type: SHOP
+    price: 3600
+    obtain-note: "Красивый суффикс рядом с вашим ником в Tab"
+    shape: TAB_TITLE
+    primary-color: "#0EA5E9"
+    secondary-color: "#A5F3FC"
+    accent-particle: NONE
+    scale: 1.0
+    title-suffix: "&8[&#0EA5E9🌊 Левиафан&8]"
+
+  title_toxic:
+    category: TITLES
+    display: "&#84CC16☣ Токсичный"
+    icon: SLIME_BALL
+    permission: "cosmetics.titles.title_toxic"
+    rarity: TOXIC
+    obtain-type: SHOP
+    price: 3000
+    obtain-note: "Красивый суффикс рядом с вашим ником в Tab"
+    shape: TAB_TITLE
+    primary-color: "#84CC16"
+    secondary-color: "#22C55E"
+    accent-particle: NONE
+    scale: 1.0
+    title-suffix: "&8[&#84CC16☣ Токсик&8]"
+
+  title_seraph:
+    category: TITLES
+    display: "<gradient:#FEF08A:#FFFFFF>☀ Серафим</gradient>"
+    icon: SUNFLOWER
+    permission: "cosmetics.titles.title_seraph"
+    rarity: CELESTIAL
+    obtain-type: SHOP
+    price: 4800
+    obtain-note: "Красивый суффикс рядом с вашим ником в Tab"
+    shape: TAB_TITLE
+    primary-color: "#FEF08A"
+    secondary-color: "#FFFFFF"
+    accent-particle: NONE
+    scale: 1.0
+    title-suffix: "&8[<gradient:#FEF08A:#FFFFFF>☀ Серафим</gradient>&8]"
+
+  title_secret_glitch:
+    category: TITLES
+    display: "<anim:#F43F5E:#22D3EE>✦ Избранный</anim>"
+    icon: ECHO_SHARD
+    permission: "cosmetics.titles.title_secret_glitch"
+    rarity: SECRET
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Красивый суффикс рядом с вашим ником в Tab"
+    shape: TAB_TITLE
+    primary-color: "#F43F5E"
+    secondary-color: "#22D3EE"
+    accent-particle: NONE
+    scale: 1.0
+    title-suffix: "&8[<anim:#F43F5E:#22D3EE>✦ Избранный</anim>&8]"
+
+  title_forbidden:
+    category: TITLES
+    display: "&#DC2626☠ Запретный"
+    icon: WITHER_ROSE
+    permission: "cosmetics.titles.title_forbidden"
+    rarity: FORBIDDEN
+    obtain-type: EXCLUSIVE
+    price: 0
+    obtain-note: "Красивый суффикс рядом с вашим ником в Tab"
+    shape: TAB_TITLE
+    primary-color: "#DC2626"
+    secondary-color: "#09090B"
+    accent-particle: NONE
+    scale: 1.0
+    title-suffix: "&8[&#DC2626☠ Запретный&8]"

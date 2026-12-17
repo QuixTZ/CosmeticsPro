@@ -1,0 +1,72 @@
+name: CosmeticsPro
+version: '${project.version}'
+main: dev.cosmetics.CosmeticsPlugin
+api-version: '1.20'
+authors: [CosmeticsTeam]
+description: Автономный плагин на партикл-косметику, мини-питомцев, броню, титулы в Tab, кейсы и баланс Coins
+commands:
+  cosmetics:
+    description: Главное меню косметики, титулы, питомцы, разделы, предпросмотр и управление эффектами
+    aliases: [cosmetic, cosm, particles, wings, cloaks, pets, titles]
+    usage: /cosmetics [категория | clear | toggle | selfview]
+  cosmeticsadmin:
+    description: Админ-панель управления косметикой игроков и перезагрузки конфига
+    aliases: [ca, cosmadmin]
+    permission: cosmetics.admin
+    usage: /ca [reload | list | info <игрок> | equip <игрок> <id> | clear <игрок>]
+  coins:
+    description: Общий баланс монет сервера (просмотр, перевод, админ-выдача)
+    aliases: [coin, balance, bal, money]
+    usage: /coins [pay <игрок> <сумма> | give/take/set/reset <игрок> <сумма>]
+  cosmarket:
+    description: Витрина и магазин косметики (общая, по категориям и по редкостям)
+    aliases: [cosmeticmarket, cmarket, cosshop]
+    usage: /cosmarket [all | categories | rarities | <категория> | <редкость>]
+  coscases:
+    description: Кейсы косметики за Coins и админ-редактор кейсов
+    aliases: [cases, case, coscase]
+    usage: /coscases [admin | create <id> | bind <id> | unbind | <id>]
+
+permissions:
+  cosmetics.use:
+    description: Доступ к открытию меню косметики /cosmetics
+    default: true
+  cosmetics.admin:
+    description: Полный доступ к админ-командам плагина косметики и монет
+    default: op
+  coins.admin:
+    description: Управление общим балансом монет игроков (/coins give/take/set/reset)
+    default: op
+  cosmetics.all:
+    description: Открывает абсолютно всю косметику всех 10 разделов
+    default: op
+  cosmetics.category.wings:
+    description: Открывает все крылья
+    default: op
+  cosmetics.category.cloaks:
+    description: Открывает все плащи
+    default: op
+  cosmetics.category.halos:
+    description: Открывает все нимбы и короны
+    default: op
+  cosmetics.category.auras:
+    description: Открывает все ауры
+    default: op
+  cosmetics.category.orbits:
+    description: Открывает все спутники и орбиты
+    default: op
+  cosmetics.category.trails:
+    description: Открывает все следы шагов
+    default: op
+  cosmetics.category.pets:
+    description: Открывает всех мини-питомцев
+    default: op
+  cosmetics.category.armor:
+    description: Открывает всю косметическую броню и шлемы
+    default: op
+  cosmetics.category.killeffects:
+    description: Открывает все эффекты убийства
+    default: op
+  cosmetics.category.titles:
+    description: Открывает все титулы-суффиксы для Tab
+    default: op

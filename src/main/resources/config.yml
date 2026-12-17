@@ -1,0 +1,119 @@
+# ==========================================
+#     CosmeticsPro — Конфигурация плагина
+# ==========================================
+
+settings:
+  # Интервал обновления 3D-партиклов в тиках (1 тик = 20 раз в секунду — плавная, плотная форма без разрывов!)
+  tick-interval: 1
+  # Коэффициент упреждения движения (1.45 + автокомпенсация пинга — косметика не отстаёт при ходьбе и спринте)
+  movement-lead-factor: 1.45
+  # Максимальная дистанция отрисовки косметики для окружающих игроков (в блоках)
+  view-distance: 48.0
+  # Скрывать ли косметику, если игрок в режиме наблюдателя (SPECTATOR) или под зельем невидимости
+  hide-when-invisible: true
+  # Видит ли сам игрок свою косметику от 1-го лица по умолчанию (false = скрыта для себя, чтобы партиклы не лезли в глаза!)
+  default-self-view: false
+  # Отображать ли окружающим чужую косметику по умолчанию (переключатель для слабых ПК в меню)
+  default-see-others: true
+  # Показывать ли цену покупки в описании закрытой косметики типа SHOP
+  show-shop-price-preview: true
+  # Символ валюты для системы монет Coins и покупок
+  currency-symbol: "⛃"
+
+# ==========================================
+#       Титулы-суффиксы в Tab (автономно)
+# ==========================================
+titles:
+  # Формат суффикса в Tab (%title% заменяется на суффикс титула)
+  tab-format: " %title%"
+  # Режим работы:
+  #   TAB_ONLY        — меняет только имя в Tab (не конфликтует с сайдбарами, работает без других плагинов)
+  #   SCOREBOARD_TEAM — добавляет суффикс через команду scoreboard (видно и в Tab, и над головой)
+  mode: "TAB_ONLY"
+  # Сохранять префикс команды scoreboard в Tab, если он настроен на сервере
+  preserve-team-prefix: true
+  # Скрывать ли титул в Tab, когда игрок включил паузу эффектов (/cosmetics toggle)
+  hide-when-paused: false
+
+# ==========================================
+#        Общий баланс монет (Coins)
+# ==========================================
+# Плейсхолдеры PlaceholderAPI:
+#   %coins_balance%   или %coins%           — чистое число монет (например: 1500)
+#   %coins_formatted% или %cosmetics_coins_formatted% — красиво с пробелами и символом (1 500 ⛃)
+#   %coins_short%     — сокращённый формат (1.5K, 2.3M)
+coins:
+  starting-balance: 0
+  allow-pay: true
+
+# Названия способов получения (отображаются в меню на закрытых и открытых предметах)
+obtain-sources:
+  SHOP:
+    badge: "&#FFD980🛒 Магазин"
+    locked-hint: "&7Можно приобрести за Coins в витрине &f/cosmarket&7!"
+  QUEST:
+    badge: "&#A8E6CF🏆 Достижение / Ивент"
+    locked-hint: "&7Выдаётся за достижения, ранги и турниры."
+  PRIVILEGE:
+    badge: "&#F4A7B9💎 Привилегия / Кейс"
+    locked-hint: "&7Доступно с привилегией или из редких кейсов."
+  EXCLUSIVE:
+    badge: "&#FF8A80★ Эксклюзив"
+    locked-hint: "&7Уникальная сезонная или админская награда."
+
+# Названия редкостей косметики
+rarities:
+  COMMON:
+    display: "&#B8C4D0Обычная"
+  RARE:
+    display: "&#8EDCE8Редкая"
+  EPIC:
+    display: "&#C4B5FDЭпическая"
+  LEGENDARY:
+    display: "&#FFD980Легендарная"
+  MYTHIC:
+    display: "&#F4A7B9Мифическая"
+  SECRET:
+    display: "&#F43F5E&l✦ Секретная"
+  FORBIDDEN:
+    display: "&#DC2626&l☠ Запретная"
+  HALLOWEEN:
+    display: "&#FB923C🎃 Хэллоуин"
+  WINTER:
+    display: "&#7DD3FC❄ Зимняя"
+  SAKURA:
+    display: "&#F4A7B9🌸 Сакура"
+  CYBER:
+    display: "&#22D3EE⚡ Киберпанк"
+  VOLCANIC:
+    display: "&#FF4500🔥 Вулканическая"
+  COSMIC:
+    display: "&#818CF8🌌 Космическая"
+  ABYSSAL:
+    display: "&#0EA5E9🌊 Глубинная"
+  TOXIC:
+    display: "&#84CC16☣ Токсичная"
+  CELESTIAL:
+    display: "&#FEF08A☀ Небесная"
+
+messages:
+  prefix: "&#F4A7B9&lCosmetics &8» &r"
+  coins-prefix: "&#FFD980&lCoins &8» &r"
+  no-permission: "&cУ вас нет прав для выполнения этой команды!"
+  only-players: "&cЭта команда доступна только игрокам."
+  player-not-found: "&cИгрок не найден или не в сети."
+  cosmetic-not-found: "&cКосметика с ID &e%id% &cне найдена!"
+  cosmetic-locked: "&cЭта косметика вам пока недоступна! &8(&7Право: &f%perm%&8)"
+  shop-coming-soon: "&#FFD980🛒 Эту косметику можно купить за Coins в витрине: &f/cosmarket"
+  cosmetic-purchased: "&aВы успешно купили %cosmetic% &aза &#FFD980%price% %currency%&a!"
+  not-enough-coins: "&cНедостаточно Coins! Нужно: &#FFD980%price% %currency% &8(у вас: &f%balance% %currency%&8)"
+  equipped: "&aВы установили %cosmetic% &7в разделе &f%category%&a!"
+  unequipped: "&eВы сняли косметику в разделе &f%category%&e."
+  cleared-all: "&eВся установленная косметика снята."
+  toggled-pause-on: "&eОтображение вашей косметики временно &cприостановлено&e."
+  toggled-pause-off: "&aОтображение вашей косметики снова &aвключено&a!"
+  toggled-self-on: "&aТеперь вы &fвидите &aсвою косметику от 1-го лица."
+  toggled-self-off: "&eВаша косметика &cскрыта &eдля вас от 1-го лица &7(другие игроки видят её всегда!)&e."
+  toggled-others-on: "&aОтображение косметики других игроков &aвключено&a."
+  toggled-others-off: "&eКосметика других игроков &cскрыта &7(режим повышения FPS)&e."
+  reloaded: "&aКонфигурация CosmeticsPro успешно перезагружена!"

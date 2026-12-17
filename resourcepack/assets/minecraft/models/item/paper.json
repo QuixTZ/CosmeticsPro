@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/paper"
+  },
+  "overrides": [
+    { "predicate": { "custom_model_data": 1001 }, "model": "cosmetics/angel_wings" },
+    { "predicate": { "custom_model_data": 1002 }, "model": "cosmetics/demon_wings" },
+    { "predicate": { "custom_model_data": 2001 }, "model": "cosmetics/royal_crown" },
+    { "predicate": { "custom_model_data": 2002 }, "model": "cosmetics/demon_horns" },
+    { "predicate": { "custom_model_data": 2003 }, "model": "cosmetics/sakura_halo" }
+  ]
+}
